@@ -4,7 +4,9 @@
 - [ ] Support floating
 
 ## Turbine
-- [ ] Implement/add better definition of the elastic properties
+- [ ] Add structural damping to windIO
+- [ ] Formalize aeroelastic modeling of nacelle assembly
+- [ ] Add elastic pitch model at blade root 
 - [ ] Update documentation following updated schema
 - [ ] Add operational conditions from the turbine, leveraging the plant schema
 - [ ] Avoid redundancies with plant ontology for environment / outputs

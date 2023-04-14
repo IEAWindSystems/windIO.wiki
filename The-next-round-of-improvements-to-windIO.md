@@ -4,6 +4,7 @@
 - [ ] Support floating
 
 ## Turbine
+- [ ] Change pitch_axis to chordwise_position_of_reference_axis
 - [ ] Add structural damping to windIO
 - [ ] Formalize aeroelastic modeling of nacelle assembly
 - [ ] Add elastic pitch model at blade root 

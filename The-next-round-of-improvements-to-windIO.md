@@ -13,3 +13,5 @@
 - [ ] Avoid redundancies with plant ontology for environment / outputs
 - [ ] Extend regression studies / include converters
 - [ ] Add the “request a feature” option
+- [ ] 1to1 match between variables in the yml and the documentation. 
+- [ ] More detailed description of the reference systems used with pictures (for example reference system for the hub)
